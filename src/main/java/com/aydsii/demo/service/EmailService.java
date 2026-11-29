@@ -45,7 +45,7 @@ public class EmailService {
                 "Tu pedido #" + pedidoId + " ha sido creado con éxito.\n" +
                 "Estado: PENDIENTE DE PAGO\n" +
                 "Link de pago: " + linkPago + "\n\n" +
-                "Tenes 60 segundos para completar el pago desde el link de arriba.\n" +
+                "Tenes 48 horas para completar el pago desde el link de arriba.\n" +
                 "Gracias por tu compra.\n"
         );
 

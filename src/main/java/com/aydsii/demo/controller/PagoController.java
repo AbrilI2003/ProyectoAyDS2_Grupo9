@@ -75,7 +75,7 @@ public class PagoController {
                     + "<h1>⏰ Link de pago expirado</h1>\n"
                     + "<div class=\"detalle\">Pedido N°: <strong>" + vista.getPedidoId() + "</strong></div>\n"
                     + "<div class=\"detalle\">Estado: <strong>CANCELADO</strong></div>\n"
-                    + "<p>El tiempo límite de 60 segundos para pagar expiró. El link <strong>no se puede regenerar</strong>.</p>\n"
+                    + "<p>El tiempo límite de 48 horas para pagar expiró. El link <strong>no se puede regenerar</strong>.</p>\n"
                     + "<p>Para realizar la compra nuevamente, generá un <strong>pedido nuevo</strong>.</p>\n"
                     + "</div>\n"
                     + "</body>\n"
