@@ -136,6 +136,7 @@ public class PagoService {
     private void cancelarPorExpiracion(Pedido pedido) {
         devolverStock(pedido);
         pedido.setEstado("CANCELADO");
+        pedido.setLinkPago(null);
         pedidoRepository.save(pedido);
         log.warn("Link expirado. Pedido " + pedido.getId() + " cancelado. Stock devuelto.");
     }
